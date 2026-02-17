@@ -72,7 +72,7 @@ function App() {
       {/* LOADING STATE */}
       {isLoading && !weather && (
         <div className="text-center animate-pulse text-xl py-20 text-blue-200">
-          Gathering weather intelligence...
+          Gathering weather intelligence....
         </div>
       )}
 

@@ -11,11 +11,12 @@ export const DailyForecast = ({ data }: DailyForecastProps) => {
 
   return (
     <div className="grid grid-cols-2 md:grid-cols-5 gap-4 w-full max-w-4xl mb-8 animate-in slide-in-from-bottom duration-700">
+
       {dailyData.slice(0, 5).map((day) => (
         <div key={day.dt} className="bg-white/20 backdrop-blur-md p-4 rounded-xl text-center shadow-lg border border-white/30">
           <p className="text-white font-semibold text-lg">{format(new Date(day.dt * 1000), "EEEE")}</p>
           <img 
-            src={`https://openweathermap.org/img/wn/${day.weather[0]?.icon}@2x.png`}
+            src={`https://openweathermap.org/img/wn/${day.weather[0]?.icon}@2x.png`}//for icon 
             className="w-16 h-16 mx-auto"
             alt="icon"
           />

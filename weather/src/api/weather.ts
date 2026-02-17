@@ -61,7 +61,7 @@ const handleApiError = (error: unknown) => {
   }
 };
 
-// --- API FUNCTIONS (Updated to accept 'unit') ---
+// --- API FUNCTIONS  ---
 
 export const getWeather = async (city: string, unit: string = "metric"): Promise<WeatherData> => {
   try {

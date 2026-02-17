@@ -23,7 +23,7 @@
     "noUncheckedIndexedAccess": true,
 
     /* Path Alias Fix */
-    "baseUrl": ".",
+    //"baseUrl": ".",
     "paths": {
       "@/*": ["./src/*"]
     }
